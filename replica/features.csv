@@ -1,0 +1,67 @@
+id,area,feature,priority,status,source,notes
+F01,shell,Sidebar điều hướng với menu con,must,done,video,"Sidebar 96px + menu con Cá nhân hoá; thanh dưới + Thêm trên mobile"
+F02,shell,Header: streak / thông báo / avatar,must,partial,video,"M6: streak + menu hiển thị; chưa có thông báo"
+F03,shell,Đăng nhập Google,must,dropped,observed,"Thay bằng đăng ký / đăng nhập email + mật khẩu (2026-11-22)"
+F04,shell,Giao diện 8 ngôn ngữ + dialog chọn ngôn ngữ,should,partial,observed,"M6: 8 ngôn ngữ cho khung trang và các màn chính (tự dịch, chưa có người bản ngữ duyệt); nhiều trang còn tiếng Việt"
+F05,shell,Theme sáng/tối,should,done,observed,"M6: sáng / tối / theo máy"
+F06,shell,Chat hỗ trợ nổi (Nhắn tin) + linh vật AI,could,todo,video,
+F07,shell,Banner cài app,could,todo,video,
+F08,shell,Skeleton loading riêng cho từng route,should,partial,video,"M0: trang chủ + chi tiết kanji"
+F09,shell,Bật/tắt Furigana toàn trang,should,done,video,"M6: bật / tắt furigana toàn trang"
+F10,kanji,Tìm kiếm kanji theo chữ / âm Hán Việt có gợi ý,must,done,observed,"M2: chữ / Hán Việt có-không dấu / nghĩa / kana / romaji"
+F11,kanji,Vẽ kanji để tra (nhận dạng nét),should,done,video,"M2: nhận dạng trên server từ nét KanjiVG"
+F12,kanji,Duyệt kanji theo N5–N1 (lưới màu theo cấp),must,done,video,"M2: 2211 chữ N5–N1 (danh sách J. Waller)"
+F13,kanji,214 bộ thủ,must,done,video,"M2: /radicals + /radicals/[n], tên Việt + biến thể"
+F14,kanji,Trang chi tiết kanji: thứ tự nét / thuộc tính / gợi ý nhớ / từ vựng chứa chữ / điều hướng chữ trước-sau,must,done,screenshot,"Dựng lại 2026-11-23 theo ảnh: không sidebar, 60/40, sao = thêm ôn tập, trọng âm khi có dữ liệu"
+F14b,kanji,Sơ đồ chiết tự (canvas có toolbar),must,done,screenshot,"Sơ đồ kéo / phóng / đổi chiều / toàn màn hình"
+F15,kanji,Flashcard kanji theo cấp,must,done,video,"M2: theo cấp (phần 50 thẻ) và theo ngày; thêm chữ chưa thuộc vào ôn tập"
+F16,kanji,Luyện viết kanji (thứ tự nét),should,done,video,"M6: /write so từng nét với KanjiVG, tô theo mẫu / viết nhớ"
+F17,kanji,Tạo file PDF luyện viết,should,done,video,"M6: /create-file"
+F18,tango,Danh sách bộ từ vựng N5–N1 (giáo trình + Extra),must,partial,video,"M3: bộ N5–N1 theo OpenJLPT, bài 20 từ; chưa có bộ Extra"
+F19,tango,Tìm kiếm từ vựng,should,done,video,"M3: chữ / kana / romaji / Hán Việt / nghĩa"
+F20,tango,Trang bài: mục lục bài + tiến độ bộ,must,done,video,"M3: mục lục bài + tiến độ bộ"
+F21,tango,Flashcard từ vựng (lật / biết / chưa biết / JP⇄VI / tự chạy / trộn / toàn màn hình / phím tắt),must,done,video,"Dựng lại 2026-11-23: từ đơn / ví dụ, tự chạy, trộn, toàn màn hình, phím tắt, sao"
+F22,tango,Chế độ Trắc nghiệm (cách đọc / kanji / nghĩa),must,done,video,"M3: cách đọc / nghĩa / từ, phím 1–4"
+F23,tango,Chế độ Nhồi nhét (gõ romaji → kana + gợi ý),should,done,video,"M6: cách đọc + âm Hán, gợi ý từng chữ, từ sai quay lại"
+F24,tango,Chế độ Dịch câu (điền chỗ trống),should,done,video,"M6: câu ví dụ Tatoeba; bản dịch tiếng Anh vì chưa có tiếng Việt"
+F25,tango,Chế độ Nghe đuổi (sắp xếp / gõ lại + tốc độ),should,done,video,"M6: sắp xếp / gõ lại, 0.5x–2x; giọng đọc của trình duyệt"
+F26,tango,Chế độ Trò chơi,could,done,video,"Ghép cặp từ – nghĩa"
+F27,tango,Danh sách thuật ngữ: từ loại / trọng âm / Hán Việt / ví dụ + ảnh + audio,must,partial,video,"Thẻ từ theo ảnh; chưa có ảnh minh hoạ (bỏ theo yêu cầu), trọng âm chờ dữ liệu"
+F28,tango,Thêm cả bài vào widget / ôn tập; đánh dấu sao,should,done,video,"Widget + ôn tập cả bài; sao trên thẻ = ôn tập"
+F29,tango,Góp ý sửa lỗi,could,done,video,"Hộp góp ý + /admin/feedback"
+F30,tango,Bảng chữ cái kana,should,done,observed,"M6: /alphabet, nghe + trắc nghiệm"
+F31,bunpo,Trang chủ ngữ pháp: tìm kiếm + chú thích ký hiệu + tiến độ tổng,must,done,video,"M4: tìm mẫu + bảng ký hiệu + tiến độ tổng"
+F32,bunpo,Giáo trình ngữ pháp: danh sách bài + tiến độ,must,done,video,"M4: sách N5–N1, bài 6 mẫu, tiến độ theo mẫu đã thuộc"
+F33,bunpo,Trang mẫu ngữ pháp: cấu trúc / giải nghĩa / phạm vi / lưu ý / ví dụ / mẫu liên quan,must,partial,video,"Dựng lại 2026-11-23 theo ảnh: 4 thẻ + ví dụ; nội dung tiếng Việt chưa soạn"
+F34,bunpo,Bài tập ngữ pháp 3 tab (Việt→Nhật / Nhật→Việt / Sắp xếp) + Kiểm tra / AI đánh giá / Xem đáp án,should,partial,screenshot,"/exercise: dịch hai chiều so đáp án mẫu (câu tiếng Anh vì chưa có tiếng Việt), sắp xếp, chọn mẫu; bỏ AI"
+F35,bunpo,Thêm mẫu vào ghi nhớ SRS,should,done,video,"M6: tab Ngữ pháp ở /anki"
+F36,bunpo,Phân tích câu (tách từ + trợ từ + từ loại),should,done,video,"M6: kuromoji + IPADIC chạy cục bộ"
+F37,bunpo,Chia thể 12 thể + luyện 10 câu + chế độ Tự nhập,should,done,video,"M6: 12 thể + 8 dạng nâng cao + tự nhập"
+F38,bunpo,Trợ từ,should,done,observed,"M6: 20 trợ từ N5–N4 tự soạn + bài luyện"
+F39,jlpt,Danh sách đề theo cấp N1–N5,must,partial,video,"M5: N5 có Đề 1 (tự soạn); N4–N1 chưa có đề"
+F40,jlpt,Trang đề: 3 phần thi + tổng kết,must,partial,video,"M5: phần Từ vựng + Ngữ pháp–Đọc hiểu; Nghe hiểu chờ audio"
+F41,jlpt,Màn làm bài: đếm ngược / điều hướng câu / đánh dấu / nộp bài / thoát,must,done,video,"M5: /thi/[id]: đếm ngược theo hạn server, lưới câu, đánh dấu, tự lưu nháp, nộp (xác nhận), thoát (lưu rồi thoát), hết giờ tự nộp"
+F42,jlpt,Màn kết quả + phân tích đáp án,must,done,inferred,"M5: điểm theo mondai, đáp án + giải thích tiếng Việt từng câu, làm lại"
+F43,jlpt,Nghe chép chính tả,could,todo,video,
+F44,jlpt,Lộ trình JLPT,could,todo,observed,/jlpt-roadmap
+F45,jlpt,Đọc hiểu (AI),could,dropped,observed,"bỏ AI"
+F46,jlpt,Shadowing,could,todo,observed,/shadowing
+F47,bjt,BJT: từ vựng / ngữ pháp / nghe / luyện đề,should,todo,observed,chưa xem
+F48,personal,Lộ trình Kanji 10 chữ/ngày: thống kê / tab cấp / chọn ngày / slider,should,partial,video2,"M2: lộ trình mặc định + học theo ngày; chưa có streak, Lộ trình của tôi"
+F48b,personal,Học theo ngày: băng chuyền 10 chữ + chi tiết + kiểm tra + đếm chữ chưa xem,should,todo,video2,/learn/{ngay}
+F48c,personal,Lộ trình của tôi (tuỳ chỉnh),could,todo,video2,chưa xem
+F48d,personal,Chọn loại flashcard (Kanji / Từ vựng) dạng modal,should,todo,video2,
+F49,personal,Ôn tập SRS kiểu Anki: thống kê + tab Kanji / Từ vựng / Ngữ pháp + trạng thái trống,must,partial,video2,"M0: /anki ôn thẻ kanji bằng FSRS + 3 thống kê; chưa có tab Từ vựng / Ngữ pháp"
+F50,personal,Sổ tay từ vựng,should,done,observed,"M6: /notebooks"
+F51,personal,Sổ tay ngữ pháp: tạo / sửa / đổi tên / xoá sổ tay,should,done,video2,"M6: /notebooks?kind=grammar"
+F52,personal,Widget,could,done,observed,"/widget chạy lần lượt các từ đã thêm"
+F52b,personal,Tạo file: thư viện 9 mẫu in A4 + trình chỉnh xem trước + In / Lưu PDF,should,done,video2,"M6: 9 mẫu A4, in / lưu PDF"
+F52c,personal,AI Format nhập từ vựng (dán JSON / văn bản thô),could,dropped,video2,"bỏ AI"
+F60,other,Hệ thống AI credit (badge / trừ credit),should,dropped,video2,"bỏ AI"
+F53,other,Trọng âm (pitch accent),could,todo,observed,/accent
+F54,other,Bảng xếp hạng XP,should,done,observed,"M6: tuần / tháng / tất cả"
+F55,other,Premium / gói Trọn đời / thanh toán,should,todo,observed,/nang-cap
+F56,other,Thông báo,could,todo,observed,
+F57,other,Góp ý / Hỗ trợ,could,todo,observed,
+F58,static,10 trang chính sách,should,todo,observed,
+F59,static,Xoá tài khoản,must,done,observed,"/settings: cần mật khẩu + gõ XOÁ; xoá cả dữ liệu học"

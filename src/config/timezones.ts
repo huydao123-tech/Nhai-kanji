@@ -1,0 +1,16 @@
+export const TIMEZONES = [
+  { id: 'Asia/Ho_Chi_Minh', label: 'Việt Nam (UTC+7)' },
+  { id: 'Asia/Bangkok', label: 'Bangkok (UTC+7)' },
+  { id: 'Asia/Jakarta', label: 'Jakarta (UTC+7)' },
+  { id: 'Asia/Manila', label: 'Manila (UTC+8)' },
+  { id: 'Asia/Tokyo', label: 'Tokyo (UTC+9)' },
+  { id: 'Asia/Seoul', label: 'Seoul (UTC+9)' },
+  { id: 'Asia/Yangon', label: 'Yangon (UTC+6:30)' },
+  { id: 'Asia/Kathmandu', label: 'Kathmandu (UTC+5:45)' },
+  { id: 'Europe/London', label: 'London' },
+  { id: 'Europe/Berlin', label: 'Berlin' },
+  { id: 'America/New_York', label: 'New York' },
+  { id: 'America/Los_Angeles', label: 'Los Angeles' },
+  { id: 'Australia/Sydney', label: 'Sydney' },
+  { id: 'UTC', label: 'UTC' },
+];

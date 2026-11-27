@@ -1,0 +1,41 @@
+@import "tailwindcss";
+/* Token sinh từ replica/design/tokens*.json (npm run tokens). */
+@import "../../replica/design/tokens.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* next/font sinh tên font có hash: nối lại vào biến token. */
+:root {
+  --app-font-sans: system-ui, var(--font-zen-maru), sans-serif;
+  --app-font-jp: var(--font-zen-maru), "Hiragino Sans", "Yu Gothic", sans-serif;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+.dark { color-scheme: dark; }
+/* Tắt furigana toàn trang (menu Hiển thị). */
+[data-furigana="off"] rt, [data-furigana="off"] rp { display: none; }
+body { min-height: 100dvh; }
+
+/* Vẽ nét: path có pathLength=1. */
+@keyframes stroke-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.stroke-anim path.drawing {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: stroke-draw var(--stroke-ms, 600ms) var(--ease-app) forwards;
+}
+
+/* Lật thẻ ôn tập */
+.flip-in { animation: flip-in 400ms var(--ease-app); }
+@keyframes flip-in { from { transform: rotateX(-80deg); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Trang in A4 (tạo file luyện viết) */
+.print-sheet { width: 210mm; height: 297mm; padding: 12mm; overflow: hidden; flex-shrink: 0; zoom: var(--sheet-zoom, 1); }
+@media print {
+  @page { size: A4; margin: 0; }
+  html, body { background: #fff !important; }
+  .print-sheet { box-shadow: none; break-after: page; zoom: 1; }
+  .print-sheet:last-child { break-after: auto; }
+  .print-sheet, .print-sheet * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+/* Bản in furigana luôn hiện cách đọc, kể cả khi đang tắt furigana trên web. */
+[data-furigana="off"] .print-furigana rt { display: revert; }

@@ -1,0 +1,294 @@
+{
+  "_about": "Chế độ tối. CHƯA ĐO (video không có cảnh tối); dựng từ theme-color #09090b của bản gốc. Cùng tên vai trò với tokens.json; chỉ khai báo các màu khác bản sáng, còn lại kế thừa. Kiểm tra: node replica/design/contrast.mjs replica/design/tokens.dark.json",
+  "color": {
+    "bg": "#0b1120",
+    "bg-grid": "#111a2e",
+    "surface": "#131c2e",
+    "surface-muted": "#1a2438",
+    "sidebar": "#0f1726",
+    "sidebar-active": "#1e293b",
+    "border": "#243044",
+    "border-strong": "#334155",
+    "border-input": "#64748b",
+    "text": "#f1f5f9",
+    "text-muted": "#cbd5e1",
+    "text-subtle": "#94a3b8",
+    "accent": "#60a5fa",
+    "accent-hover": "#93c5fd",
+    "accent-soft": "#172554",
+    "on-accent": "#0b1120",
+    "cta": "#fb923c",
+    "cta-hover": "#fdba74",
+    "on-cta": "#1c1917",
+    "highlight": "#facc15",
+    "on-highlight": "#1c1917",
+    "practice": "#1a2238",
+    "practice-bar": "#121829",
+    "practice-raised": "#263052",
+    "on-practice": "#ffffff",
+    "on-practice-muted": "#a3b1c6",
+    "band-1": "#0369a1",
+    "band-2": "#075985",
+    "band-3": "#0c4a6e",
+    "band-soft": "#0c2236",
+    "on-band": "#ffffff",
+    "warning-bg": "#2a2306",
+    "warning-text": "#fde68a",
+    "danger": "#f87171",
+    "danger-soft": "#3b1212",
+    "on-danger": "#1c1917",
+    "success": "#4ade80",
+    "success-soft": "#0f2e1a",
+    "on-success": "#0b1120",
+    "level-n1": "#dc2626",
+    "level-n2": "#c2410c",
+    "level-n3": "#eab308",
+    "level-n4": "#15803d",
+    "level-n5": "#2563eb",
+    "on-level-n1": "#ffffff",
+    "on-level-n2": "#ffffff",
+    "on-level-n3": "#1c1917",
+    "on-level-n4": "#ffffff",
+    "on-level-n5": "#ffffff",
+    "cell-n1": "#3b1717",
+    "cell-n2": "#3a2210",
+    "cell-n3": "#36300c",
+    "cell-n4": "#132544",
+    "cell-n5": "#0f3027",
+    "pos-noun": "#93c5fd",
+    "pos-verb": "#86efac",
+    "pos-adj": "#fdba74",
+    "pos-sentence": "#c4b5fd",
+    "pos-plain": "#5eead4",
+    "accent-mark": "#fb923c",
+    "focus": "#60a5fa",
+    "frame": "#334155",
+    "brand": "#38adff",
+    "orange-mark": "#fb923c",
+    "review": "#fdc700",
+    "review-border": "#f0b100",
+    "on-review": "#1e2939",
+    "flash": "#2e3856",
+    "flash-hint": "#3b4468",
+    "flash-bar": "#1a1f36",
+    "flash-line": "#364153",
+    "term": "#2a2f4a",
+    "term-line": "#363e54",
+    "set-n5": "#0095ff",
+    "set-n4": "#0077cc",
+    "set-n3": "#005999",
+    "set-n2": "#00477a",
+    "set-n1": "#0b3a5c",
+    "row-alt": "#1b263b"
+  },
+  "pairs": [
+    [
+      "text",
+      "bg"
+    ],
+    [
+      "text",
+      "surface"
+    ],
+    [
+      "text",
+      "surface-muted"
+    ],
+    [
+      "text",
+      "sidebar-active"
+    ],
+    [
+      "text-muted",
+      "bg"
+    ],
+    [
+      "text-muted",
+      "surface"
+    ],
+    [
+      "text-muted",
+      "surface-muted"
+    ],
+    [
+      "text-subtle",
+      "surface"
+    ],
+    [
+      "accent",
+      "surface"
+    ],
+    [
+      "accent",
+      "bg"
+    ],
+    [
+      "on-accent",
+      "accent"
+    ],
+    [
+      "on-accent",
+      "accent-hover"
+    ],
+    [
+      "accent",
+      "accent-soft"
+    ],
+    [
+      "on-cta",
+      "cta"
+    ],
+    [
+      "on-cta",
+      "cta-hover"
+    ],
+    [
+      "on-highlight",
+      "highlight"
+    ],
+    [
+      "on-practice",
+      "practice"
+    ],
+    [
+      "on-practice",
+      "practice-bar"
+    ],
+    [
+      "on-practice",
+      "practice-raised"
+    ],
+    [
+      "on-practice-muted",
+      "practice"
+    ],
+    [
+      "on-practice-muted",
+      "practice-bar"
+    ],
+    [
+      "on-band",
+      "band-1"
+    ],
+    [
+      "on-band",
+      "band-2"
+    ],
+    [
+      "on-band",
+      "band-3"
+    ],
+    [
+      "text",
+      "band-soft"
+    ],
+    [
+      "warning-text",
+      "warning-bg"
+    ],
+    [
+      "danger",
+      "surface"
+    ],
+    [
+      "on-danger",
+      "danger"
+    ],
+    [
+      "danger",
+      "danger-soft"
+    ],
+    [
+      "success",
+      "surface"
+    ],
+    [
+      "on-success",
+      "success"
+    ],
+    [
+      "success",
+      "success-soft"
+    ],
+    [
+      "on-level-n1",
+      "level-n1"
+    ],
+    [
+      "on-level-n2",
+      "level-n2"
+    ],
+    [
+      "on-level-n3",
+      "level-n3"
+    ],
+    [
+      "on-level-n4",
+      "level-n4"
+    ],
+    [
+      "on-level-n5",
+      "level-n5"
+    ],
+    [
+      "text",
+      "cell-n1"
+    ],
+    [
+      "text",
+      "cell-n2"
+    ],
+    [
+      "text",
+      "cell-n3"
+    ],
+    [
+      "text",
+      "cell-n4"
+    ],
+    [
+      "text",
+      "cell-n5"
+    ],
+    [
+      "pos-noun",
+      "surface"
+    ],
+    [
+      "pos-verb",
+      "surface"
+    ],
+    [
+      "pos-adj",
+      "surface"
+    ],
+    [
+      "pos-sentence",
+      "surface"
+    ],
+    [
+      "pos-plain",
+      "surface"
+    ],
+    [
+      "accent-mark",
+      "practice",
+      "ui"
+    ],
+    [
+      "border-input",
+      "surface",
+      "ui"
+    ],
+    [
+      "focus",
+      "surface",
+      "ui"
+    ],
+    [
+      "focus",
+      "bg",
+      "ui"
+    ]
+  ]
+}
